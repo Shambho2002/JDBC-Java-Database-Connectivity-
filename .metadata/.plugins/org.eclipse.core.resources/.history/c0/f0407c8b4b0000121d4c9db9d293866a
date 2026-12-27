@@ -1,0 +1,5 @@
+package org.springjdbc.dbconfig;
+
+public class DBConfig {
+
+}

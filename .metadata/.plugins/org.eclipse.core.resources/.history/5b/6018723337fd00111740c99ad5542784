@@ -1,0 +1,11 @@
+package org.SpringJDBC.dbConfig;
+
+import org.springframework.jdbc.datasource.DriverManagerDataSource;
+
+public class DBClientApplication {
+
+	public static void main(String[] args) {
+		DriverManagerDataSource dataSource = new DriverManagerDataSource();
+	}
+
+}

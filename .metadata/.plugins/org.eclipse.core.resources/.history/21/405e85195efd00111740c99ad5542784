@@ -1,0 +1,11 @@
+package org.SpringJDBC.main;
+
+import org.SpringJDBC.dbconfig.DBConfig;
+
+public class JdbcClientApplication {
+
+	public static void main(String[] args) {
+		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(DBConfig.class);
+	}
+
+}

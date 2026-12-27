@@ -1,0 +1,15 @@
+package org.SpringJdbc.dbconfig;
+
+import org.springframework.jdbc.datasource.DriverManagerDataSource;
+
+public class DBConfig {
+	
+	public DriverManagerDataSource getDataSource() {
+		DriverManagerDataSource dataSource = new DriverManagerDataSource();
+		dataSource.setUsername("Shambhu Sharma");
+		dataSource.setPassword("Sh@mbhu26");
+		dataSource.setUrl("jdbc:mysql://localhost:3306/springjdbc1");
+		dataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
+		return dataSource;
+	}
+}

@@ -1,0 +1,7 @@
+package org.SpringJDBC1.dbconfig;
+
+@Configuration
+@ComponentScan(basePackages = {"org.SpringJDBC1"})
+public class DBConfig {
+	
+}

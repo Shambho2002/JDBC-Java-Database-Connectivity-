@@ -1,0 +1,20 @@
+package org.SpringJDBC.dbConfig;
+
+import org.springframework.jdbc.datasource.DriverManagerDataSource;
+
+public class DBClientApplication {
+
+	public static void main(String[] args) {
+		DriverManagerDataSource dataSource = new DriverManagerDataSource();
+		dataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
+		dataSource.setUsername("Shambhu Sharma");
+		dataSource.setPassword("Sh@mbhu26");
+		dataSource.setUrl("jdbc:mysql://localhost:3360/databasename");
+		if(dataSource != null) {
+			System.out.println("Database is connected Successfully!");
+		}
+		else {
+			System.out.println("Database is not connected!");
+	}
+
+}

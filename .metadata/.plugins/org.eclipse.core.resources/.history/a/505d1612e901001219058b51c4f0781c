@@ -1,0 +1,54 @@
+package org.springjdbc.clientapp;
+
+import java.util.Scanner;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+public class JdbcClientApplication {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner input = new Scanner(System.in);
+		
+		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+		
+		do {
+			System.out.println("[0] : Exit");
+			System.out.println("[1] : INSERT");
+			System.out.println("[2] : DELETE");
+			System.out.println("[3] : UPDATE");
+			System.out.println("[4] : SELECT");
+			
+			System.out.print("Enter Choice : ");
+			int choice = input.nextInt();
+			
+			switch(choice) {
+			
+			case 0:
+				System.exit(0);
+				break;
+			
+			case 1:
+				System.out.print("Enter Name : ");
+				String name = input.nextLine();
+				
+				System.out.print("Enter Percentage : ");
+				float per = input.nextFloat();
+				break;
+				
+			case 2:
+				break;
+				
+			case 3:
+				break;
+				
+			case 4:
+				break;
+			
+			default:
+				System.out.println("INVALID CHOICE !!!");
+			}
+		}while(true);
+	}
+
+}

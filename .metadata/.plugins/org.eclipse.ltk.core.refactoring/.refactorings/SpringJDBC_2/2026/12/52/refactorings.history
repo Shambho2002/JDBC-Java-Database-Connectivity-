@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;org.SpringJDBC.dbconfig&apos; to &apos;org.SpringJDBC2.dbconfig&apos;&#x0D;&#x0A;- Original project: &apos;SpringJDBC_2&apos;&#x0D;&#x0A;- Original element: &apos;SpringJDBC_2/src/main/java/org.SpringJDBC.dbconfig&apos;&#x0D;&#x0A;- Renamed element: &apos;SpringJDBC_2/src/main/java/org.SpringJDBC2.dbconfig&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;org.SpringJDBC.dbconfig&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;org.SpringJDBC.dbconfig" name="org.SpringJDBC2.dbconfig" qualified="false" references="true" stamp="1797866869034" textual="false" version="1.0"/>
+</session>

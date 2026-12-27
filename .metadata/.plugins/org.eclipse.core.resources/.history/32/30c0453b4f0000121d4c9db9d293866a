@@ -1,0 +1,34 @@
+package org.springjdbc.repository;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springjdbc.model.Student;
+
+public class StudentRepositoryImpl implements StudentRepository{
+
+	@Override
+	public boolean isAddStudent(Student model) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+	@Override
+	public Optional<List<Student>> getAllStudents() {
+		// TODO Auto-generated method stub
+		return Optional.empty();
+	}
+
+	@Override
+	public boolean isDeleteStudent(int id) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+	@Override
+	public Student getUpdateStudent(Student model) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

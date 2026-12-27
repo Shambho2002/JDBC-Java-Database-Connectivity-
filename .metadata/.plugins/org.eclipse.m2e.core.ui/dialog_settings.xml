@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="E:\GIRI&apos;S TECH HUB\Java Full Stack Course\AdvanceJava\SpringJDBC\SpringJDBCPractical\SpringJDBC_4\src\main\java\org\SpringJDBC\main\JdbcClientApplication.java"/>
+			<item value="E:\GIRI&apos;S TECH HUB\Java Full Stack Course\AdvanceJava\SpringJDBC\SpringJDBCPractical\SpringJDBC_1\src\main\java\org\SpringJDBC1\main\JdbcClientApplication.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="org.springjdbc.project"/>
+			<item value="org.springjdbc13"/>
+			<item value="org.springjdbc12"/>
+			<item value="org.springjdbc11"/>
+			<item value="org.SpringJDBC10"/>
+			<item value="org.SpringJDBC9"/>
+			<item value="org.SpringJDBC8"/>
+			<item value="org.SpringJDBC7"/>
+			<item value="org.SpringJDBC_6"/>
+			<item value="org.SpringJDBC_5"/>
+			<item value="org.SpringJDBC4"/>
+			<item value="org.SpringJDBC3"/>
+			<item value="org.SpringJDBC2"/>
+			<item value="org.SpringJDBC_1"/>
+			<item value="org.SpringJDBC"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="SpringJDBCProject"/>
+			<item value="SpringJDBCProcedureCall"/>
+			<item value="SpringJDBCUpdateOperation"/>
+			<item value="SpringJDBCReadOperation3"/>
+			<item value="SpringJDBCReadOperation2"/>
+			<item value="SpringJDBCReadOperation1"/>
+			<item value="SpringJDBCReadOperation"/>
+			<item value="SpringJDBCUpdatedOperation"/>
+			<item value="SpringJDBCDeleteOperation"/>
+			<item value="SpringJDBC6"/>
+			<item value="SpringJDBC5"/>
+			<item value="SpringJDBC_4"/>
+			<item value="org.SpringJDBC_4"/>
+			<item value="SpringJDBC_3"/>
+			<item value="SpringJDBC_2"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

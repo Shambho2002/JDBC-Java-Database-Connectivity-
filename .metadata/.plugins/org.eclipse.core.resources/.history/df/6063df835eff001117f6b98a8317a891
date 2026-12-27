@@ -1,0 +1,5 @@
+package org.springjdbc.model;
+
+public class Employee {
+
+}

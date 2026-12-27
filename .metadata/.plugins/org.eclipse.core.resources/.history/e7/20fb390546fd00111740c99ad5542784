@@ -1,0 +1,11 @@
+package org.SpringJDBC1.main;
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class JdbcClientApplication {
+
+	public static void main(String[] args) {
+		ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("test.xml");
+	}
+
+}

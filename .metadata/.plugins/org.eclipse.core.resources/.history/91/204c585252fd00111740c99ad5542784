@@ -1,0 +1,18 @@
+package org.SpringJDBC.dbconfig;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+@ComponentScan(basePackages = {org.SpringJDBC.dbconfig})
+public class DBConfig {
+	@Bean(name = "dataSource")
+	public DriverManagerDataSource getDataSource() {
+
+	}
+
+	public JdbcTemplate getTemplate() {
+
+	}
+}

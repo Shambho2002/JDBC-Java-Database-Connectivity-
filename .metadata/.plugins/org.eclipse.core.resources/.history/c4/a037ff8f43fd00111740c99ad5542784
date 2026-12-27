@@ -1,0 +1,20 @@
+package org.SpringJDBC1.dbconfig;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.jdbc.datasource.DriverManagerDataSource;
+
+@Configuration
+@ComponentScan(basePackages = {"org.SpringJDBC1"})
+public class DBConfig {
+	
+	@Bean(name = "dataSource")
+	public DriverManagerDataSource getDataSource() {
+		DriverManagerDataSource dataSource = new DriverManagerDataSource();
+		dataSource.setUsername("Shambhu Sharma");
+		dataSource.setPassword("Sh@mbhu26");
+		dataSource.setUrl("jdbc:mysql://localhost:3306/springjdbc1");
+		return dataSource;
+	}
+}

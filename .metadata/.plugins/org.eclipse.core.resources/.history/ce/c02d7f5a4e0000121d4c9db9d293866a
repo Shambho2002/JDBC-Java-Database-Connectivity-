@@ -1,0 +1,5 @@
+package org.springjdbc.service;
+
+public class StudentServiceImpl {
+
+}

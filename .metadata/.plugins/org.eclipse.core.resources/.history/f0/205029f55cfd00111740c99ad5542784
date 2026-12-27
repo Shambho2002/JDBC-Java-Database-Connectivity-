@@ -1,0 +1,33 @@
+package org.SpringJDBC.model;
+
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+import org.springframework.jdbc.core.PreparedStatementSetter;
+
+public class EmpParam implements PreparedStatementSetter{
+	private String name;
+	private int salary;
+	
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public int getSalary() {
+		return salary;
+	}
+
+	public void setSalary(int salary) {
+		this.salary = salary;
+	}
+
+	@Override
+	public void setValues(PreparedStatement ps) throws SQLException {
+		// TODO Auto-generated method stub
+		
+	}
+}
