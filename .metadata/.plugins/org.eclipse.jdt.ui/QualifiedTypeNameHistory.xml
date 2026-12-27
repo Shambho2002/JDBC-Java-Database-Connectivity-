@@ -8,8 +8,8 @@
     <fullyQualifiedTypeName name="org.SpringJDBC.dbconfig.DBConfig"/>
     <fullyQualifiedTypeName name="org.springframework.context.annotation.AnnotationConfigApplicationContext"/>
     <fullyQualifiedTypeName name="org.springframework.jdbc.core.JdbcTemplate"/>
-    <fullyQualifiedTypeName name="org.springjdbc.dbconfig.DBConfig"/>
     <fullyQualifiedTypeName name="org.springframework.jdbc.datasource.DriverManagerDataSource"/>
     <fullyQualifiedTypeName name="java.sql.PreparedStatement"/>
     <fullyQualifiedTypeName name="org.springframework.jdbc.core.PreparedStatementSetter"/>
+    <fullyQualifiedTypeName name="org.springjdbc.dbconfig.DBConfig"/>
 </qualifiedTypeNameHistroy>
